@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proposed Her</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="tenor-gif-embed" data-postid="22885016" data-width="100%"></div>
+    <script async src="https://tenor.com/embed.js"></script>
+
+    <h1>Do you love me? 🤗</h1>
+    <p>Chiku is all yours</p>
+
+    <div class="btn">
+      <a href="yes.html">Yes</a>
+      <a href="no1.html">No</a>
+    </div>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Please Think Again</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="tenor-gif-embed" data-postid="22050818"></div>
+    <script async src="https://tenor.com/embed.js"></script>
+
+    <h1>Please think again! 🙄</h1>
+    <p>itni jaldi na matt bolo 😥</p>
+
+    <div class="btn">
+      <a href="yes.html">Yes</a>
+      <a href="no2.html">No</a>
+    </div>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ek Aur Baar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="tenor-gif-embed" data-postid="15195810"></div>
+    <script async src="https://tenor.com/embed.js"></script>
+
+    <h1>Ek aur baar soch lo! 😣</h1>
+    <p>kyu aisa kar rahi ho plzzz 😣</p>
+
+    <div class="btn">
+      <a href="yes.html">Yes</a>
+      <a href="no3.html">No</a>
+    </div>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Last Chance</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="tenor-gif-embed" data-postid="15974530976611222074"></div>
+    <script async src="https://tenor.com/embed.js"></script>
+
+    <h1>Baby maan jao na 😭</h1>
+    <p>bhut galat baat hai yrr 😭</p>
+
+    <div class="btn">
+      <a href="yes.html">Yes</a>
+      <a href="#" id="move-random">No</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>She Said Yes!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="tenor-gif-embed" data-postid="253027946666209433"></div>
+    <script async src="https://tenor.com/embed.js"></script>
+
+    <h1>I knew it! You love me a lot 😘</h1>
+  </div>
+</body>
+</html>
+function moveRandomEl(elm) {
+  elm.style.position = "absolute";
+  elm.style.top = Math.random() * 80 + "%";
+  elm.style.left = Math.random() * 80 + "%";
+}
+
+const btn = document.getElementById("move-random");
+
+btn.addEventListener("mouseenter", () => {
+  moveRandomEl(btn);
+});
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #d9a6a6;
+}
+
+.container {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tenor-gif-embed {
+  max-width: 200px;
+  margin: auto;
+}
+
+.btn {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+
+.btn a {
+  text-decoration: none;
+  color: #111;
+  background: white;
+  padding: 10px 25px;
+  border-radius: 50px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
